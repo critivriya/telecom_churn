@@ -121,6 +121,5 @@ The analysis highlights the importance of customer tenure, contract type, and pa
 
 ---
 
-**Author:** Riya Das
 
 **Skills:** SQL | Power BI | DAX | Data Analysis | Data Visualization
