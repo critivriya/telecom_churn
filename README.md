@@ -47,7 +47,7 @@ Created an interactive dashboard to visualize customer churn patterns and key pe
 
 ### Dashboard Preview
 
-![Telecom Customer Churn Dashboard](Images/dashboard.png)
+![Telecom Customer Churn Dashboard](churn_dash.png)
 
 ### Key Performance Indicators (KPIs)
 
